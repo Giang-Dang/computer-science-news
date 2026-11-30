@@ -687,6 +687,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 
 ### Explanation Evaluation
 
+- [Rethinking Saliency Maps: A Cognitive Human Aligned Taxonomy and Evaluation Framework for Explanations](xai/explanation-evaluation/2025-11-13-rethinking-saliency-maps-cognitive-taxonomy-evaluation.md)
 - [XAI-Arena: Can LLMs Assess the Quality of XAI Explanations?](xai/explanation-evaluation/2026-09-24-xai-arena-llm-judge-xai-explanations.md)
 
 ### Visual Interpretability
