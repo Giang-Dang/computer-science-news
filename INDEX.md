@@ -692,6 +692,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 
 ### Visual Interpretability
 
+- [Beyond Cross-Modal Alignment: Measuring and Leveraging Modality Gap in Vision-Language Models](xai/visual-interpretability/2026-02-25-beyond-cross-modal-alignment-modality-gap-vlm.md)
 - [Counterfactual Contrastive Analysis: Visual Explanations through Disentangled Generative Models](xai/visual-interpretability/2026-08-19-counterfactual-contrastive-analysis.md)
 
 ### XAI Foundations
