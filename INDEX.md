@@ -832,6 +832,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 - [Towards Verifiable Transformers: Solver-Checkable Circuit Explanations](xai/mechanistic-interpretability/2026-05-26-verifiable-transformers-solver-checkable-circuit-explanations.md)
 - [Transformer Field Theory: A Response-Theoretic Approach to Mechanistic Interpretability](xai/mechanistic-interpretability/2026-05-25-transformer-field-theory-response-theoretic-mechanistic-interpretability.md)
 - [MechRL: Reinforcement Learning Agents Perform Circuit Discovery for Mechanistic Interpretability](xai/mechanistic-interpretability/2026-05-26-mechrl-circuit-discovery-reinforcement-learning.md)
+- [Unlocking the Black Box of Latent Reasoning: An Interpretability-Guided Approach to Intervention](xai/mechanistic-interpretability/2026-05-31-unlocking-black-box-latent-reasoning.md)
 - [Ablation-Reversible Heads Don't Transfer: A Stress Test for Mechanistic Role Claims in Transformers](xai/mechanistic-interpretability/2026-06-06-ablation-reversible-heads-transfer-mechanistic-role-claims.md)
 - [Subspace-Aware Sparse Autoencoders for Effective Mechanistic Interpretability](xai/mechanistic-interpretability/2026-06-06-subspace-aware-sparse-autoencoders-mechanistic-interpretability.md)
 - [The Standard Interpretable Model: A General Theory of Interpretable Machine Learning Using Lagrangian Mechanics](xai/mechanistic-interpretability/2026-06-10-standard-interpretable-model-lagrangian-mechanics.md)
