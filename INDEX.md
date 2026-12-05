@@ -675,6 +675,10 @@ A navigable index of paper summaries in this repository, organized by topic.
 - [ConceptFlow: Hierarchical and Fine-grained Concept-Based Explanation for Convolutional Neural Networks](xai/concept-based-explanations/2025-09-16-conceptflow-hierarchical-concept-based-explanation.md)
 - [Prototype-Grounded Concept Models for Verifiable Concept Alignment](xai/concept-based-explanations/2026-04-17-prototype-grounded-concept-models-verifiable-alignment.md)
 
+### Counterfactual Explanations
+
+- [Counterfactual Training: Teaching Models Plausible and Actionable Explanations](xai/counterfactual-explanations/2026-01-29-counterfactual-training-plausible-actionable-explanations.md)
+
 ### Fairness Interpretability
 
 - [Analyzing Fairness of Neural Network Prediction via Counterfactual Dataset Generation](xai/fairness-interpretability/2026-02-11-fairness-counterfactual-dataset-generation.md)
