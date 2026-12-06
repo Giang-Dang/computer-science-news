@@ -634,6 +634,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 
 - [Causal-Copilot: An Autonomous Causal Analysis Agent](xai/causal-interpretability/2025-04-27-causal-copilot-autonomous-agent.md)
 - [Causal SHAP: Feature Attribution with Dependency Awareness through Causal Discovery](xai/causal-interpretability/2025-08-31-causal-shap-feature-attribution-dependency-awareness.md)
+- [From Black-box to Causal-box: Towards Building More Interpretable Models](xai/causal-interpretability/2025-10-24-from-black-box-to-causal-box.md)
 - [DANCE: Actionable and Diverse Counterfactual Explanations Incorporating Domain Knowledge and Causal Constraints](xai/causal-interpretability/2025-11-25-dance-counterfactual-explanations-causal-constraints.md)
 - [Axiomatic Foundations of Counterfactual Explanations](xai/causal-interpretability/2026-02-03-axiomatic-foundations-counterfactual-explanations.md)
 - [Position: Causality is Key for Interpretability Claims to Generalise](xai/causal-interpretability/2026-02-18-causality-key-interpretability-claims.md)
