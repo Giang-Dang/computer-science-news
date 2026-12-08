@@ -860,6 +860,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 - [Spectral Outliers Reveal Dominant Learned Structure in Transformer Attention](xai/mechanistic-interpretability/2026-08-08-spectral-outliers-transformer-attention.md)
 - [Certified Interventional Fidelity: Anytime-Valid, Adaptive Evaluation of Causal Claims in Mechanistic Interpretability](xai/mechanistic-interpretability/2026-07-09-certified-interventional-fidelity-causal-claims.md)
 - [The Misery of Mechanistic Interpretability: A Formal Perspective](xai/mechanistic-interpretability/2026-09-18-misery-mechanistic-interpretability-formal-perspective.md)
+- [Certified Mechanistic Interpretability: Lifting Single-Input Findings to Bounded Neighbourhoods](xai/mechanistic-interpretability/2026-09-17-certified-mechanistic-interpretability-bounded-neighbourhoods.md)
 - [PhysSAE: Mechanistic Interpretability of PINNs with Sparse Autoencoders](xai/mechanistic-interpretability/2026-09-07-physsae-mechanistic-interpretability-pinns.md)
 - [Feature Superposition in Neural Networks: From Theory to Practice](xai/mechanistic-interpretability/2026-10-20-feature-superposition-neural-networks.md)
 - [Sparse Autoencoders for Mechanistic Interpretability in NLP: A Critical Survey of Recoverability, Interpretability, and Utility](xai/mechanistic-interpretability/2026-10-14-sparse-autoencoders-mechanistic-interpretability-nlp-critical-survey.md)
