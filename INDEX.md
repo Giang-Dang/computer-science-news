@@ -689,6 +689,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 - [Robustly Improving LLM Fairness in Realistic Settings via Interpretability](xai/fairness-interpretability/2026-06-10-robustly-improving-llm-fairness-via-interpretability.md)
 - [Detecting and Mitigating Bias by Treating Fairness as a Symmetry Operation](xai/fairness-interpretability/2026-06-02-fairness-as-symmetry-operation-bias-detection.md)
 - [Interpretable and Fair Generalized Additive Neural Networks via Multi-objective Learning](xai/fairness-interpretability/2026-09-05-interpretable-fair-gam-neural-networks.md)
+- [Fairness in Explainable AI Narratives: Decomposing Social Disparities in LLM-Generated Explanations](xai/fairness-interpretability/2026-11-09-fairness-explainable-ai-narratives-llm-disparities.md)
 
 ### Explanation Evaluation
 
