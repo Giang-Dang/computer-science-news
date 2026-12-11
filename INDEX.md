@@ -652,6 +652,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 
 ### Concept Based Explanations
 
+- [What's in the Bottle? A Survey and Roadmap of Concept Bottleneck Models](xai/concept-based-explanations/2026-12-01-survey-roadmap-concept-bottleneck-models.md)
 - [DictXAI: Revisiting Explainable AI Through Model-Independent Concept Dictionaries](xai/concept-based-explanations/2026-10-07-dictxai-model-independent-concept-dictionaries.md)
 - [ConEx: Human-Interpretable Saliency Maps via Concept-Aware Attribution](xai/concept-based-explanations/2026-10-03-conex-human-interpretable-saliency-maps.md)
 - [A Unifying Framework of Concept-based Explainable AI with Completeness Guarantees](xai/concept-based-explanations/2026-09-28-unifying-framework-concept-based-completeness-guarantees.md)
