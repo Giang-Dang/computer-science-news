@@ -881,6 +881,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 
 ### Robustness and Stability
 
+- [Explaining the Saliency Map Sparsity of Adversarially-Trained Neural Networks](xai/robustness-stability/2026-10-01-saliency-sparsity-adversarial-training.md)
 - [Beyond Gradient-Based Attacks: Adversarial Robustness and Explainability Stability in Cybersecurity Classifiers](xai/robustness-stability/2026-07-02-adversarial-robustness-explainability-stability-cybersecurity.md)
 
 ### Theoretical Foundations
