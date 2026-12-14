@@ -679,6 +679,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 
 ### Counterfactual Explanations
 
+- [Unifying Image Counterfactuals and Feature Attributions with Latent-Space Adversarial Attacks](xai/counterfactual-explanations/2025-04-21-unifying-counterfactuals-feature-attribution-latent-adversarial.md)
 - [Counterfactual Training: Teaching Models Plausible and Actionable Explanations](xai/counterfactual-explanations/2026-01-29-counterfactual-training-plausible-actionable-explanations.md)
 
 ### Fairness Interpretability
