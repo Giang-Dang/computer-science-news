@@ -886,6 +886,10 @@ A navigable index of paper summaries in this repository, organized by topic.
 - [Explaining the Saliency Map Sparsity of Adversarially-Trained Neural Networks](xai/robustness-stability/2026-10-01-saliency-sparsity-adversarial-training.md)
 - [Beyond Gradient-Based Attacks: Adversarial Robustness and Explainability Stability in Cybersecurity Classifiers](xai/robustness-stability/2026-07-02-adversarial-robustness-explainability-stability-cybersecurity.md)
 
+### Robustness-Interpretability
+
+- [Explanation-Guided Adversarial Training for Robust and Interpretable Models](xai/robustness-interpretability/2026-03-02-explanation-guided-adversarial-training.md)
+
 ### Theoretical Foundations
 
 - [Investigating the Duality of Interpretability and Explainability in Machine Learning](xai/theoretical-foundations/2025-03-27-duality-interpretability-explainability-integration-framework.md)
