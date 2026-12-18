@@ -901,3 +901,4 @@ A navigable index of paper summaries in this repository, organized by topic.
 ### XAI Surveys
 
 - [Explainable AI: The Latest Advancements and New Trends](xai/xai-surveys/2025-05-11-explainable-ai-latest-advancements-trends.md)
+- [Towards Transparent AI: A Survey on Explainable Language Models](xai/xai-surveys/2025-09-25-towards-transparent-ai-explainable-language-models.md)
