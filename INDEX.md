@@ -698,6 +698,10 @@ A navigable index of paper summaries in this repository, organized by topic.
 - [Rethinking Saliency Maps: A Cognitive Human Aligned Taxonomy and Evaluation Framework for Explanations](xai/explanation-evaluation/2025-11-13-rethinking-saliency-maps-cognitive-taxonomy-evaluation.md)
 - [XAI-Arena: Can LLMs Assess the Quality of XAI Explanations?](xai/explanation-evaluation/2026-09-24-xai-arena-llm-judge-xai-explanations.md)
 
+### Evaluation Methodology
+
+- [Is AI Interpretability Out of Control? Mapping and Auditing Methodological Risks](xai/evaluation-methodology/2026-12-06-ai-interpretability-out-of-control-methodological-risks.md)
+
 ### Visual Interpretability
 
 - [Beyond Cross-Modal Alignment: Measuring and Leveraging Modality Gap in Vision-Language Models](xai/visual-interpretability/2026-02-25-beyond-cross-modal-alignment-modality-gap-vlm.md)
