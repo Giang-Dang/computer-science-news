@@ -711,6 +711,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 - [Beyond Cross-Modal Alignment: Measuring and Leveraging Modality Gap in Vision-Language Models](xai/visual-interpretability/2026-02-25-beyond-cross-modal-alignment-modality-gap-vlm.md)
 - [Counterfactual Contrastive Analysis: Visual Explanations through Disentangled Generative Models](xai/visual-interpretability/2026-08-19-counterfactual-contrastive-analysis.md)
 - [WISH: Word-Informed Selection of Heads for Vision-Language Explainability](xai/visual-interpretability/2026-11-26-wish-word-informed-selection-heads-vlm-explainability.md)
+- [ConceptAttention: Diffusion Transformers Learn Highly Interpretable Features](xai/visual-interpretability/2025-02-06-conceptattention-diffusion-transformers-interpretable-features.md)
 
 ### XAI Foundations
 
