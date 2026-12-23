@@ -885,6 +885,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 - [A Mechanistic Interpretability Study of an Astronomy Foundation Model](xai/mechanistic-interpretability/2026-11-11-mechanistic-interpretability-astronomy-foundation-model.md)
 - [Separating Interpretability and Reconstruction in Sparse Autoencoders (DualSAE)](xai/mechanistic-interpretability/2026-11-18-dualsae-separating-interpretability-reconstruction.md)
 - [Interpreting Diffusion Model Activations in Natural Language](xai/mechanistic-interpretability/2026-11-24-interpreting-diffusion-model-activations-natural-language.md)
+- [Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability](xai/mechanistic-interpretability/2026-11-27-prompt-geometry-pullback-fisher-metrics-llm-interpretability.md)
 - [Mechanistic Interpretability of Deep Neural Networks: Methods, Frameworks, and Perspectives](xai/mechanistic-interpretability/2026-11-10-mechanistic-interpretability-methods-frameworks-perspectives.md)
 - [Cross-Model Circuit Discovery: Understanding Shared and Model-Specific Circuits in Vision Transformers](xai/mechanistic-interpretability/2026-12-04-cross-model-circuit-discovery.md)
 
