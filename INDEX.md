@@ -889,6 +889,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 - [Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability](xai/mechanistic-interpretability/2026-11-27-prompt-geometry-pullback-fisher-metrics-llm-interpretability.md)
 - [Mechanistic Interpretability of Deep Neural Networks: Methods, Frameworks, and Perspectives](xai/mechanistic-interpretability/2026-11-10-mechanistic-interpretability-methods-frameworks-perspectives.md)
 - [Cross-Model Circuit Discovery: Understanding Shared and Model-Specific Circuits in Vision Transformers](xai/mechanistic-interpretability/2026-12-04-cross-model-circuit-discovery.md)
+- [Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design](xai/mechanistic-interpretability/2026-12-10-opening-black-box-operator-llm-algorithm-design.md)
 
 ### Self Explaining Models
 
