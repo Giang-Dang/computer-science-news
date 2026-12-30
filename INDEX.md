@@ -810,6 +810,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 
 ### Mechanistic Interpretability
 
+- [Interpretability (Propositional and Mechanistic) Needs Behavior](xai/mechanistic-interpretability/2026-12-14-interpretability-propositional-mechanistic-needs-behavior.md)
 - [Open Problems in Mechanistic Interpretability](xai/mechanistic-interpretability/2025-01-27-open-problems-mechanistic-interpretability.md)
 - [An Explainable Transformer Circuit for Compositional Generalization](xai/mechanistic-interpretability/2025-02-19-explainable-transformer-circuit-compositional-generalization.md)
 - [Mechanistic Unveiling of Transformer Circuits: Self-Influence as a Key to Model Reasoning](xai/mechanistic-interpretability/2025-02-28-mechanistic-unveiling-transformer-circuits-self-influence.md)
