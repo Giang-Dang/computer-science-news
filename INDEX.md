@@ -917,6 +917,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 
 ### XAI Surveys
 
+- [Explainable AI 2016 to 2026: A Tutorial and Research Outlook](xai/xai-surveys/2026-12-26-explainable-ai-2016-2026-tutorial-research-outlook.md)
 - [Explainable AI for Scientific Discovery: A Systematic Review](xai/xai-surveys/2026-12-23-explainable-ai-scientific-discovery-systematic-review.md)
 - [Explainable AI: The Latest Advancements and New Trends](xai/xai-surveys/2025-05-11-explainable-ai-latest-advancements-trends.md)
 - [Towards Transparent AI: A Survey on Explainable Language Models](xai/xai-surveys/2025-09-25-towards-transparent-ai-explainable-language-models.md)
