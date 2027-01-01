@@ -204,10 +204,12 @@ A navigable index of paper summaries in this repository, organized by topic.
 - [AgentForge: An Immersive Role-Playing Platform for Learning Agentic Software Engineering](llm-agents-dev/agent-orchestration/2026-08-04-agentforge-immersive-learning-agentic-software-engineering.md)
 - [Learning Compositional Meta-Routing for Agentic Workflows: An Executable Benchmark](llm-agents-dev/agent-orchestration/2026-08-23-learning-compositional-meta-routing-agentic-workflows.md)
 - [AgentScope 1.0: A Developer-Centric Framework for Building Agentic Applications](llm-agents-dev/agent-orchestration/2026-08-25-agentscope-1-0-developer-centric-agentic-framework.md)
+- [CodeTeam: An LLM-Powered Multi-Agent Framework for Repository-Level Code Generation](llm-agents-dev/agent-orchestration/2026-06-20-codeteam-multi-agent-repository-code-generation.md)
 - [Agents in the Wild: Where Research Meets Deployment](llm-agents-dev/agent-orchestration/2026-07-19-agents-in-wild-research-meets-deployment.md)
 - [ProgRouter: Online Progress-Guided Orchestration for Multi-Agent LLM Workflows under Quality-Cost Tradeoffs](llm-agents-dev/agent-orchestration/2026-08-25-progrouter-online-progress-guided-orchestration-workflows.md)
 - [Zero-Shot Self-Orchestration with Ledger-Based Control for Improved LLM Coding Performance](llm-agents-dev/agent-orchestration/2026-08-26-zero-shot-self-orchestration-ledger-based-control.md)
 - [Difficulty-Aware Agentic Orchestration for Query-Specific Multi-Agent Workflows](llm-agents-dev/agent-orchestration/2026-09-11-difficulty-aware-agentic-orchestration-query-workflows.md)
+- [AECP: Artifact-Exclusive Communication Protocol for Multi-Agent Code Generation](llm-agents-dev/agent-orchestration/2026-10-16-aecp-artifact-exclusive-communication-protocol.md)
 - [ADIAS: Automated Design of Interactive Agentic Systems](llm-agents-dev/agent-orchestration/2026-08-03-adias-automated-design-interactive-agentic-systems.md)
 - [Inducing Reasoning Primitives from Agent Traces](llm-agents-dev/agent-orchestration/2026-06-04-inducing-reasoning-primitives-agent-traces.md)
 - [Agent Memory: Characterization and System Implications of Stateful Long-Horizon Workloads](llm-agents-dev/agent-orchestration/2026-06-04-agent-memory-characterization-long-horizon-workloads.md)
@@ -359,6 +361,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 
 ### Skill Based Agents
 
+- [Grounded Skill Synthesis from Code at Scale for Agentic Intelligence](llm-agents-dev/skill-based-agents/2026-09-04-code2skill-grounded-skill-synthesis-from-code.md)
 - [ContinualSkillBench: Can LLM Agents Truly Evolve Their Capabilities?](llm-agents-dev/skill-based-agents/2026-08-04-continualskillbench-llm-agents-evolve-capabilities.md)
 - [Evaluating Skills, Not Just Agents: Agentic Continuous Evaluation of Skills](llm-agents-dev/skill-based-agents/2026-08-20-evaluating-skills-agentic-continuous-evaluation.md)
 - [SkillMaster: Toward Autonomous Skill Mastery in LLM Agents](llm-agents-dev/skill-based-agents/2026-05-09-skillmaster-autonomous-skill-mastery-llm-agents.md)
