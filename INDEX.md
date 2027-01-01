@@ -40,6 +40,8 @@ A navigable index of paper summaries in this repository, organized by topic.
 
 ## Computer Vision
 
+- [H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection](computer-vision/2026-12-09-h2-detr-hierarchical-hybrid-vision-transformer-real-time-detection.md)
+- [ReDHF: Reviving the Discarded High-Resolution Feature for Transformer-Based Tiny Object Detection](computer-vision/2026-11-05-redhf-reviving-high-resolution-feature-tiny-object-detection.md)
 - [From RGB Generation to Dense Field Readout: Pixel-Space Dense Prediction with Text-to-Image Models](computer-vision/2026-07-09-from-rgb-generation-to-dense-field-readout-pixel-space-dense-prediction.md)
 - [Where Does Vision Meet Language? Understanding and Refining Visual Fusion in MLLMs via Contrastive Attention](computer-vision/2026-08-11-where-vision-meets-language-mllm-fusion-attention.md)
 - [SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models](computer-vision/2026-08-03-spatiolm-spatial-intelligence-vision-language-models.md)
@@ -587,6 +589,7 @@ A navigable index of paper summaries in this repository, organized by topic.
 
 ## Systems
 
+- [HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training](systems/2026-12-05-hyperinfrarsi-evidence-guided-distributed-training-optimization.md)
 - [Self-Evolving Distributed Memory Architecture for Scalable AI Systems](systems/2026-01-09-self-evolving-distributed-memory-scalable-ai.md)
 - [OrbitFlow: SLO-Aware Long-Context LLM Serving with Fine-Grained KV Cache Reconfiguration](systems/2026-01-10-orbitflow-slo-aware-llm-serving-kv-cache.md)
 - [EnergyMamba: An Uncertainty-Aware Graph-Enhanced Selective State Space Model for Energy Consumption Prediction](systems/2026-05-30-energymamba-uncertainty-aware-energy-prediction.md)
