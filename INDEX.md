@@ -636,6 +636,10 @@ A navigable index of paper summaries in this repository, organized by topic.
 - [Agentic Explainable Artificial Intelligence (Agentic XAI): LLM-Driven Iterative Refinement for Enhanced Explanations](xai/agentic-interpretability/2025-12-24-agentic-xai-llm-driven-explanation-refinement.md)
 - [Generative Interpretability via Scalable Neuro-Symbolic Models](xai/agentic-interpretability/2026-09-11-generative-interpretability-scalable-neuro-symbolic.md)
 
+### Activation Steering
+
+- [Steer Like the LLM: Activation Steering that Mimics Prompting](xai/activation-steering/2026-05-05-steer-like-llm-activation-steering-mimics-prompting.md)
+
 ### Causal Interpretability
 
 - [Causal-Copilot: An Autonomous Causal Analysis Agent](xai/causal-interpretability/2025-04-27-causal-copilot-autonomous-agent.md)
